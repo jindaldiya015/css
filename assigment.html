@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            box-sizing:border-box;
+            padding:0;
+            margin:0;
+        }
+        header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px;
+            background-color:#121212;
+            color:white;
+        }
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+        }
+        #introduction{
+            text-align:center;
+            padding:50px;
+            animation-name:box;
+                animation-duration: 2s;
+        }
+        #btn{
+            padding:10px 20px;
+            background-color:#0e0e0e;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+       #sale{
+            background-color:rgb(228, 133, 133);
+            color:white;
+            padding:10px;
+            
+        }
+        #sale-text{
+            font-size:20px;
+            font-weight:bold;
+            animation-name:move;
+             animation-duration: 5s;
+            animation-timing-function: linear;
+             animation-direction: reverse; 
+             animation-iteration-count: infinite;
+        }
+
+        @keyframes move{
+            from {
+                
+                transform: translateX(0px);
+            }
+            to {
+                
+                transform: translateX(100vw);
+            }
+        }
+        @keyframes box{
+            from {
+                opacity:0;
+                transform: translateX(100px);
+
+                
+            }
+            to {
+                opacity:100px;
+                transform: translateY(0px);
+               
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>StyleHub</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <div id="introduction">
+        <h2>Welcome to StyleHub</h2>
+        <p>Discover the latest trends and upgrade your style with our exclusive collection.</p>
+        <button id="btn">Explore collection</button>
+    </div>
+    <div id="sale">
+       <h4 id="sale-text">MEGA SALE-50% OFF</h4> 
+    </div>
+</body>
+</html>
